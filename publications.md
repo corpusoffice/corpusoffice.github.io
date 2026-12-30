@@ -8,7 +8,7 @@ permalink: /publications/
 
 Forthcoming. Nähe und Länge in Konkurrenz? – Zur Interaktion von Antezedensposition und Relativsatzlänge bei der Relativsatzextraposition im Deutschen. In: _Muttersprache_.
 
-2025.12. [Ist _nihao_ nur ein Grußwort? Ausgrenzung durch sprachliche Stereotypisierung](https://doi.org/10.19195/0137-1169.45.3). (with Sarnai Chuluunbat-Kath, Chaomin Zheng and Karin Pittner). In: _Studia Linguistica_ 45, 47-67.
+2026.12. [Ist _nihao_ nur ein Grußwort? Ausgrenzung durch sprachliche Stereotypisierung](https://doi.org/10.19195/0137-1169.45.3). (with Sarnai Chuluunbat-Kath, Chaomin Zheng and Karin Pittner). In: _Studia Linguistica_ 45, 47–67.
 
 2024.12. [Genitivvariation bei sekundären Präpositionen: Eine korpusbasierte Analyse am Beispiel von _innerhalb_ und _außerhalb_](https://doi.org/10.53371/61193). (with Karin Pittner). In: _Muttersprache_ 134(4), 297–317.
 
